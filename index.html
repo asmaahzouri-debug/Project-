@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أسماء الحزوري | معرض أعمال</title>
+<meta name="claude:search" content="Arabic portfolio website of Asmaa Alhazzouri, a beginner web developer and computer science student. It shows her HTML and CSS projects as a card gallery with screenshots, her role in each project, a skills section, a training story, and a contact section with a CV button. Light blue and mint design, right-to-left.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12283a;--muted:#5b7388;--bg:#f4faff;--card:#fff;--line:#d6eaf8;--p:#1b7cc4;--p2:#14598f;--mint:#7fdcc4;--soft:#e4f3fd;--r:20px}
+@media (prefers-color-scheme:dark){:root{--ink:#eaf5fd;--muted:#9fb9cc;--bg:#0c1a26;--card:#12273a;--line:#223c52;--soft:#183148;--p:#6cc3f5;--p2:#a8dcf9}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1080px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav b{font-weight:800;color:var(--p)}
+nav .links{display:flex;gap:16px;font-size:15px;overflow-x:auto}
+nav .links a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav .links a:hover{color:var(--p)}
+</style>
+<nav><div class="in"><b>Prog Asmaa</b><div class="links"><a href="#about">عني</a><a href="#projects">مشاريعي</a><a href="#skills">مهاراتي</a><a href="#training">التدريب</a><a href="#contact">تواصل</a></div></div></nav>
+
+<style>
+.hero{background:linear-gradient(160deg,#1a78bf,#3da5e8 55%,#7fd0f7);color:#fff;padding:64px 18px 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:var(--mint);opacity:.18;inset-inline-start:-120px;bottom:-160px}
+.hero .in{max-width:1080px;margin:auto;position:relative;z-index:1}
+.tag{display:inline-block;background:rgba(255,255,255,.25);color:#fff;padding:2px 14px;border-radius:99px;font-size:14px;font-weight:700}
+.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.25;margin:14px 0 8px;font-weight:800}
+.hero p{max-width:560px;color:#f0f9ff;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:99px;border:2px solid transparent;font:700 16px Tajawal,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--mint);color:#12332a}
+.btn.ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.stats{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
+.stats div{font-size:14px;color:#e6f5ff}.stats strong{display:block;font-size:30px;color:#fff;line-height:1.2}
+</style>
+<header class="hero"><div class="in">
+<span class="tag">مطوّرة ويب مبتدئة · حمص</span>
+<h1>أسماء الحزوري</h1>
+<p>طالبة علوم حاسوب، بحوّل الأفكار والتصاميم لصفحات ويب حقيقية باستخدام HTML وCSS. هون بتلاقوا مشاريعي مع دوري بكل واحد منها.</p>
+<div class="btns"><a class="btn main" href="#projects">شاهد مشاريعي</a><a class="btn ghost" href="#contact">تواصل معي</a></div>
+<div class="stats"><div><strong id="count">13</strong>مشروع</div><div><strong>HTML · CSS</strong>التقنيات</div><div><strong dir="ltr">@dev.asmaa</strong>فيديوهات شرح</div></div>
+</div></header>
+
+<style>
+section{max-width:1080px;margin:auto;padding:64px 18px 8px}
+h2{font-size:30px;font-weight:800;margin-bottom:6px}
+h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;background:var(--mint);margin-top:6px}
+.lead{color:var(--muted);margin:12px 0 26px;max-width:640px}
+.about{display:grid;gap:20px;grid-template-columns:1.4fr 1fr}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.facts{list-style:none;padding:0}
+.facts li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.facts li:last-child{border:0}.facts span{color:var(--muted)}
+</style>
+<section id="about">
+<h2>عني</h2>
+<div class="about">
+<div class="box"><p>مرحباً، أنا أسماء الحزوري، طالبة علوم حاسوب بمدينة حمص. بدأت رحلتي بالبرمجة بتعلّم أساسيات HTML وCSS، وكل مشروع بنيته بإيدي من الصفر: من صفحة سيرة ذاتية بسيطة لحد مواقع كاملة بتصميم عصري.</p><br><p>بحب التصميم والفن، و<b>بصمّم فيديوهات</b> تعليمية قصيرة بالعربي بشرح فيها HTML وCSS للمبتدئين، وبنشرها على صفحتي <b dir="ltr">dev.asmaa</b>.</p></div>
+<div class="box"><ul class="facts"><li><span>الاسم</span>أسماء الحزوري</li><li><span>الاختصاص</span>علوم الحاسوب</li><li><span>المدينة</span>حمص</li><li><span>اللغات</span>العربية</li><li><span>أصمّم</span>فيديوهات تعليمية</li><li><span>أتعلّم الآن</span>JavaScript</li></ul></div>
+</div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{font:700 15px Tajawal,sans-serif;padding:6px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--p);border-color:var(--p);color:#fff}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(30,120,200,.18)}
+.shot{position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden;border:0;padding:0;cursor:zoom-in;display:block;width:100%}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:object-position 3.2s ease-in-out}
+.card:hover .shot img{object-position:bottom}
+.badge{position:absolute;inset-block-start:10px;inset-inline-start:10px;background:rgba(14,48,76,.78);color:#fff;font-size:13px;padding:1px 12px;border-radius:99px}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{font-size:20px;font-weight:800;line-height:1.5}
+.body p{color:var(--muted);font-size:15.5px;line-height:1.75}
+.role{background:var(--soft);border-radius:12px;padding:8px 12px;font-size:15px}
+.role b{color:var(--p)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:0 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.shot.ph{cursor:default;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(140deg,#1a78bf,#5cc4f5 65%,#9be8d3)}
+.hero{border-radius:0 0 44px 44px;padding-bottom:92px}
+.card{box-shadow:0 4px 18px rgba(30,120,200,.08)}
+.card .shot{border-bottom:1px solid var(--line)}
+.body h3{color:var(--p2)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.acts{display:flex;gap:8px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.acts .btn{padding:6px 16px;font-size:15px;border-width:1.5px}
+.acts .btn.a{background:var(--p);color:#fff}
+.acts .btn.b{border-color:var(--line);color:var(--ink);background:transparent}
+</style>
+<section id="projects">
+<h2>مشاريعي</h2>
+<p class="lead">كل مشروع معه صورة للصفحة، وصف مختصر، ودوري فيه. مرّري الماوس فوق الصورة لمعاينة الصفحة كاملة، أو اضغطي عليها لعرضها بالحجم الكبير.</p>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<style>
+.skills{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.sk b{display:flex;justify-content:space-between}
+.bar{height:8px;background:var(--soft);border-radius:8px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--mint));border-radius:8px}
+</style>
+<section id="skills">
+<h2>مهاراتي</h2>
+<p class="lead">المستوى تقريبي ويعكس مرحلة التعلّم الحالية.</p>
+<div class="skills" id="skills-list"></div>
+</section>
+
+<style>
+.story p{margin-bottom:12px}
+.quote{border-inline-start:4px solid var(--mint);padding:6px 16px;color:var(--muted);margin-top:16px}
+</style>
+<section id="training">
+<h2>تجربتي بالتدريب</h2>
+<div class="box story" style="margin-top:20px">
+<p>تجربتي مع HTML وCSS كانت أكثر من مجرد تدريب، كانت أول خطوة حقيقية إلي بعالم البرمجة. ما اكتفيت بالمعلومات النظرية، بل طبّقت بإيدي وشفت نتيجة تعبي قدامي، وهذا زاد حماسي لأكمل.</p>
+<p>بشكر الأستاذ مؤيد على دعمه وتوجيهاته وصبره معنا، وروح التعاون بين أفراد الفريق اللي علّمتني إنو العمل الجماعي بيخلّينا نتعلم من بعض ونوصل لنتائج أفضل.</p>
+<p class="quote">نصيحتي لكل مبتدئ: لا تخاف من البداية ولا تستعجل النتائج. كل مبرمج محترف بدأ يوماً بأول سطر كود.</p>
+</div>
+</section>
+
+<style>
+.contact{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.ct{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;display:block}
+.ct small{color:var(--muted);display:block}
+.ct b{word-break:break-all;direction:ltr;unicode-bidi:plaintext;display:block}
+.ct.soon b{color:var(--muted);font-weight:500}
+a.ct:hover{border-color:var(--p)}
+.cvrow{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.cvrow .btn{background:var(--p);color:#fff}
+.cvrow .btn.o{background:transparent;color:var(--ink);border-color:var(--line)}
+footer{text-align:center;color:var(--muted);padding:56px 18px 40px;font-size:15px}
+</style>
+<section id="contact">
+<h2>تواصل معي</h2>
+<p class="lead">للتعاون أو أي استفسار، أنا موجودة على:</p>
+<div class="contact" id="contact-list"></div>
+<div class="cvrow" id="cvrow"></div>
+</section>
+<footer>© 2026 أسماء الحزوري · Prog Asmaa 💻✨</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,25,40,.92);display:none;flex-direction:column;align-items:center;padding:14px}
+.lb.on{display:flex}
+.lb .top{width:100%;max-width:980px;display:flex;justify-content:space-between;align-items:center;color:#fff;gap:10px}
+.lb h4{font-size:17px}
+.lb .x{background:#fff2;color:#fff;border:0;border-radius:99px;font:700 15px Tajawal,sans-serif;padding:4px 16px;cursor:pointer}
+.lb .stage{flex:1;overflow:auto;width:100%;max-width:980px;margin-top:10px;border-radius:12px;background:#fff}
+.lb .stage img{width:100%;display:block}
+.lb .nav{display:flex;gap:10px;margin-top:10px;align-items:center;color:#fff}
+.lb .nav button{background:var(--mint);border:0;border-radius:99px;padding:3px 18px;font:700 15px Tajawal,sans-serif;cursor:pointer}
+.cvm{background:#fff;color:#12283a;padding:26px;line-height:1.8;direction:rtl}
+.cvm h1{font-size:26px}.cvm h3{margin-top:14px;color:#14598f;border-bottom:2px solid #d6eaf8}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض المشروع">
+<div class="top"><h4 id="lb-t"></h4><button class="x" id="lb-x">إغلاق ✕</button></div>
+<div class="stage" id="lb-s"></div>
+<div class="nav" id="lb-n"><button id="lb-p">السابق</button><span id="lb-c"></span><button id="lb-nx">التالي</button></div>
+</div>
+
+<script>
+/* ===== عدّلي هون بياناتك الحقيقية، وكل شي بالصفحة بيتحدّث لحاله ===== */
+const CONFIG={
+  email:"",                 // مثال: asmaa@gmail.com
+  linkedin:"",              // رابط حسابك على لينكدإن
+  github:"",                // رابط حسابك على GitHub
+  instagram:"https://www.instagram.com/thecreativecoder20",
+  cvUrl:""                  // رابط السيرة PDF (مثلاً من Google Drive)، لو فاضي بنولّدها تلقائياً
+};
+
+/* url: رابط المشروع المنشور (GitHub Pages مثلاً). لو فاضي ما بيظهر الزر. */
+const PROJECTS=[
+{id:"surplus",cat:"مشاريع جامعية",title:"منصة إدارة الفائض المجتمعي",img:["surplus"],url:"https://lnkd.in/dWyUjdsA",
+ desc:"مشروع جامعي جماعي: منصة رقمية تربط الجهات المانحة بالجمعيات الخيرية، وتسهّل عرض الفائض وحجزه وتنظيم استلامه ونقله لضمان وصول الموارد لمستحقيها.",
+ role:"شاركت ضمن فريق من ثلاث طالبات، بإشراف الأستاذ طلال سلطان، بتحليل المتطلبات الوظيفية وغير الوظيفية وتصميم فكرة المنصة.",tags:["تحليل المتطلبات","تصميم أنظمة","عمل جماعي"]},
+{id:"hospital",cat:"مشاريع جامعية",title:"إدارة قاعدة معطيات مشفى (PostgreSQL)",img:["hospital"],url:"https://lnkd.in/dJyGb_NM",
+ desc:"مشروع متكامل لقاعدة معطيات مشفى: مخطط الكيانات والعلاقات (ERD) والمخطط العلائقي، أوامر DDL والقيود وتكامل البيانات، إدخال البيانات (DML) واستعلامات SQL متنوعة.",
+ role:"شاركت ضمن فريق من ثلاث طالبات ببناء ERD والمخطط العلائقي وكتابة أوامر DDL وDML واختبار القيود والاستعلامات.",tags:["PostgreSQL","SQL","ERD","تصميم قواعد بيانات"]},
+{id:"tour",cat:"مواقع كاملة",title:"موقع سياحتك لدنيا",img:["tour-home","tour-about","tour-dest","tour-book"],url:"https://asmaahzouri-debug.github.io/asmaa-hz/",
+ desc:"موقع سياحي عربي من أربع صفحات: رئيسية بصورة غلاف، من نحن، جدول الوجهات مع الأسعار ومعرض صور، ونموذج حجز.",
+ role:"صممت الصفحات الأربع وكتبت الكود كاملاً، وربطتها ببعض بقائمة تنقّل موحّدة، وصممت جدول الوجهات ونموذج الحجز.",tags:["HTML","CSS","جداول","نماذج"]},
+{id:"center",cat:"مواقع كاملة",title:"مركز الأمل المجتمعي",img:["center"],url:"",
+ desc:"صفحة لمركز مجتمعي: أنشطة وبرامج على شكل بطاقات، وفعاليات، ونموذج تسجيل بالنشاط.",
+ role:"صممت الواجهة بالكامل، وبنيت بطاقات الأنشطة ونموذج التسجيل بتنسيق متناسق مع هوية المركز.",tags:["HTML","CSS","نماذج"]},
+{id:"yasmine",cat:"مواقع كاملة",title:"حي الياسمين",img:["yasmine"],url:"",
+ desc:"صفحة تعريفية لحي سكني: خدمات الحي، آخر الأخبار، جدول الفعاليات القادمة وروابط سريعة.",
+ role:"كتبت هيكل الصفحة وتنسيقها، وصممت بطاقات الخدمات وجدول الفعاليات.",tags:["HTML","CSS","جداول"]},
+{id:"aurora",cat:"صفحات هبوط",title:"Aurora Wellness",img:["aurora"],url:"",
+ desc:"صفحة هبوط بتصميم داكن لساعة ذكية صحية، بعنوان كبير وصورة المنتج وقائمة علوية.",
+ role:"طبّقت التصميم بالكامل بـ CSS: الألوان، الخطوط، وتوزيع العناصر.",tags:["HTML","CSS","Landing page"]},
+{id:"offers",cat:"صفحات هبوط",title:"عروض هذا الأسبوع",img:["offers"],url:"",
+ desc:"صفحة عروض لمتجر إلكتروني: بطاقات منتجات بأسعار وشارات خصم، واشتراك بالنشرة البريدية.",
+ role:"صممت بطاقات العروض وشارات الخصم ونموذج الاشتراك وتنسيقها بالكامل.",tags:["HTML","CSS","نماذج"]},
+{id:"art",cat:"صفحات شخصية",title:"أسماء، عالم الفن والرسم",img:["art"],url:"",
+ desc:"صفحة بورتفوليو فني: خدمات الرسم (بورتريه، لوحات زيتية، رسم رقمي)، رؤيتي الفنية ودعوة للتواصل.",
+ role:"كتبت المحتوى وصممت الصفحة، وطبّقت مفاهيم أولوية الـ CSS (Tag ثم Class ثم ID).",tags:["HTML","CSS","Specificity"]},
+{id:"colors",cat:"صفحات شخصية",title:"أسماء، عالمي بين الألوان والخيال",img:["colors"],url:"",
+ desc:"صفحة تعريف شخصية بهوية بلون العنابي: اهتماماتي (الرسم، التصميم الجرافيكي، تصميم الشخصيات) وخطوتي القادمة.",
+ role:"صممت الصفحة وبطاقات الاهتمامات والتدرجات اللونية بالكامل.",tags:["HTML","CSS"]},
+{id:"cv",cat:"صفحات شخصية",title:"سيرتي الذاتية (أول مشروع)",img:["cv"],url:"",
+ desc:"أول صفحة بنيتها: معلومات شخصية، مهارات، لغات، جدول دورات، وروابط تنقّل داخلية.",
+ role:"كتبتها من الصفر لتطبيق أساسيات HTML: العناوين، القوائم، الجداول، الصور والروابط.",tags:["HTML"]},
+{id:"homs",cat:"نماذج واستبيانات",title:"استبيان مشروع برمجي لخدمة محافظة حمص",img:["homs-survey"],url:"",
+ desc:"استبيان لجمع مشكلات الناس اليومية في حمص: بيانات شخصية، تحديد المشكلة ودرجة تأثيرها، ومقترحات الحل.",
+ role:"صممت النموذج بأقسامه ومنسدلاته وأشرطة التقييم، وتنسيقه بلون وردي مريح.",tags:["HTML","CSS","Forms"]},
+{id:"health",cat:"نماذج واستبيانات",title:"استبيان صحي لخدمة المجتمع",img:["health-survey"],url:"",
+ desc:"نموذج متعدد الأقسام: معلومات شخصية، اختيارات، قوائم منسدلة، أشرطة تقييم، وخانات اختيار.",
+ role:"بنيت النموذج بجميع أنواع الحقول، ونظّمته بأقسام واضحة وسهلة التعبئة.",tags:["HTML","CSS","Forms"]},
+{id:"access",cat:"نماذج واستبيانات",title:"مبادرة الوصول الرقمي للجميع",img:["access"],url:"",
+ desc:"صفحة مقالية عن إمكانية الوصول (Accessibility): نصائح سريعة، أمثلة وكود داخل الصفحة، ونموذج مشاركة.",
+ role:"كتبت المحتوى ونسّقته بعناوين وقوائم وكتل كود، وصممت نموذج المشاركة.",tags:["HTML","CSS","Accessibility"]},
+{id:"library",cat:"صفحات تعليمية",title:"المكتبة الرقمية النور",img:["library"],url:"",
+ desc:"صفحة تعرّف بمكتبة رقمية: صور، قوائم، جدول أسعار حسب الفئات، ومقطع فيديو تعريفي.",
+ role:"طبّقت عناصر الوسائط (صورة، فيديو)، الجداول، القوائم والروابط الداخلية.",tags:["HTML","جداول","وسائط"]},
+{id:"book",cat:"صفحات تعليمية",title:"متجر الكتب",img:["bookstore"],url:"",
+ desc:"صفحة لمتجر كتب لتدريب تنسيق النصوص: عناوين، تمييز، أسعار قديمة وجديدة، ومعادلات (H₂O و 2²).",
+ role:"كتبتها لإتقان وسوم النص: mark وsup وsub وdel وغيرها.",tags:["HTML"]}
+];
+
+const SKILLS=[["HTML",85],["CSS",75],["تصميم نماذج وجداول",80],["تصميم فيديوهات تعليمية",85],["حل المشكلات",80],["العمل الجماعي",90],["JavaScript (قيد التعلّم)",30]];
+
+const $=s=>document.querySelector(s),mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const src=n=>"img/"+n+".jpg";
+
+/* بطاقات المشاريع */
+const cats=["الكل",...new Set(PROJECTS.map(p=>p.cat))];let cur="الكل";
+function drawChips(){const c=$("#chips");c.textContent="";cats.forEach(k=>{const b=mk("button","chip",k);b.setAttribute("aria-pressed",k===cur);b.onclick=()=>{cur=k;drawChips();drawGrid()};c.append(b)})}
+function drawGrid(){const g=$("#grid");g.textContent="";PROJECTS.filter(p=>cur==="الكل"||p.cat===cur).forEach(p=>{
+ const card=mk("article","card"),has=p.img.length>0,shot=mk(has?"button":"div","shot"+(has?"":" ph"));
+ if(has){shot.setAttribute("aria-label","عرض "+p.title);
+ const im=mk("img");im.src=src(p.img[0]);im.alt="صورة من مشروع "+p.title;im.loading="lazy";shot.append(im);
+ if(p.img.length>1)shot.append(mk("span","badge",p.img.length+" صفحات"));
+ shot.onclick=()=>openLb(p)}else{shot.append(mk("span",0,p.ph||"💡"))}
+ const b=mk("div","body");b.append(mk("h3",0,p.title),mk("p",0,p.desc));
+ const r=mk("div","role");r.append(mk("b",0,"دوري: "),document.createTextNode(p.role));b.append(r);
+ const t=mk("div","tags");p.tags.forEach(x=>t.append(mk("span",0,x)));b.append(t);
+ const a=mk("div","acts"),v=mk("button","btn a","عرض الصور");v.onclick=()=>openLb(p);if(has)a.append(v);
+ if(p.url&&/^https:\/\//.test(p.url)){const l=mk("a",has?"btn b":"btn a",p.url.includes("lnkd.in")?"المنشور على LinkedIn ↗":"فتح المشروع ↗");l.href=p.url;l.target="_blank";l.rel="noopener";a.append(l)}
+ b.append(a);card.append(shot,b);g.append(card)});reveal()}
+function reveal(){const els=document.querySelectorAll(".card:not(.reveal),.sk:not(.reveal),.box:not(.reveal),.ct:not(.reveal)");if(!("IntersectionObserver"in window)){return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});els.forEach(e=>{e.classList.add("reveal");io.observe(e)})}
+drawChips();drawGrid();$("#count").textContent=PROJECTS.length;
+
+/* مهارات */
+SKILLS.forEach(([n,v])=>{const d=mk("div","sk"),b=mk("b");b.append(mk("span",0,n),mk("span",0,v+"%"));const bar=mk("div","bar"),i=mk("i");i.style.width=v+"%";bar.append(i);d.append(b,bar);$("#skills-list").append(d)});
+
+/* عارض الصور */
+let P=null,I=0;const lb=$("#lb");
+function showImg(){const s=$("#lb-s");s.textContent="";const im=mk("img");im.src=src(P.img[I]);im.alt=P.title;s.append(im);s.scrollTop=0;
+ $("#lb-n").style.display=P.img.length>1?"flex":"none";$("#lb-c").textContent=(I+1)+" / "+P.img.length}
+function openLb(p){P=p;I=0;$("#lb-t").textContent=p.title;showImg();lb.classList.add("on")}
+function closeLb(){lb.classList.remove("on")}
+$("#lb-x").onclick=closeLb;$("#lb-p").onclick=()=>{I=(I-1+P.img.length)%P.img.length;showImg()};$("#lb-nx").onclick=()=>{I=(I+1)%P.img.length;showImg()};
+lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
+addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")closeLb();if(P&&P.img.length>1){if(e.key==="ArrowLeft")$("#lb-nx").click();if(e.key==="ArrowRight")$("#lb-p").click()}});
+
+setTimeout(reveal,0);
+/* التواصل */
+const C=[["LinkedIn",CONFIG.linkedin&&"عرض الملف الشخصي",CONFIG.linkedin,"أضيفي رابط حسابك"],["GitHub",CONFIG.github&&"عرض الحساب",CONFIG.github,"أضيفي رابط حسابك"],["Instagram","@thecreativecoder20",CONFIG.instagram]];
+C.forEach(([k,v,h,ph])=>{const ok=v&&h;const e=mk(ok?"a":"div","ct"+(ok?"":" soon"));if(ok){e.href=h;e.target="_blank";e.rel="noopener"}e.append(mk("small",0,k),mk("b",0,ok?v:(ph||"قريباً")));$("#contact-list").append(e)});
+
+/* السيرة الذاتية */
+function cvHtml(){const li=a=>a.map(x=>"<li>"+x+"</li>").join("");
+ return `<h1>أسماء الحزوري</h1><p>مطوّرة ويب مبتدئة · طالبة علوم حاسوب · حمص</p>
+ <h3>نبذة</h3><p>طالبة علوم حاسوب مهتمة بتطوير الويب، بحوّل التصاميم لصفحات حقيقية باستخدام HTML وCSS، ولدي ${PROJECTS.length} مشروعاً تطبيقياً.</p>
+ <h3>المهارات</h3><ul>${li(SKILLS.map(s=>s[0]))}</ul>
+ <h3>المشاريع</h3><ul>${li(PROJECTS.map(p=>"<b>"+p.title+"</b>: "+p.role))}</ul>
+ <h3>التدريب</h3><p>تدريب HTML وCSS بإشراف الأستاذ مؤيد مع عمل جماعي ضمن فريق.</p>
+ <h3>اللغات</h3><p>العربية</p>
+ <h3>التواصل</h3><ul>${li([CONFIG.linkedin&&"LinkedIn: "+CONFIG.linkedin,CONFIG.github&&"GitHub: "+CONFIG.github,"Instagram: @thecreativecoder20"].filter(Boolean))}</ul>`}
+const row=$("#cvrow");
+if(CONFIG.cvUrl&&/^https:\/\//.test(CONFIG.cvUrl)){const a=mk("a","btn","⬇ تحميل السيرة الذاتية");a.href=CONFIG.cvUrl;a.target="_blank";a.rel="noopener";row.append(a)}
+else{
+ const v=mk("button","btn","📄 عرض السيرة الذاتية");v.onclick=()=>{P={title:"السيرة الذاتية",img:[]};$("#lb-t").textContent="السيرة الذاتية";const s=$("#lb-s");s.textContent="";const d=mk("div","cvm");d.innerHTML=cvHtml();s.append(d);$("#lb-n").style.display="none";lb.classList.add("on")};row.append(v);
+ Promise.resolve(window.claude?.use?.("downloads")).then(d=>{if(!d)return;const b=mk("button","btn o","⬇ تحميل (Word)");b.onclick=async()=>{try{await d.save({filename:"Asmaa-Alhazzouri-CV.doc",data:new Blob(["\ufeff<html dir='rtl' lang='ar'><head><meta charset='utf-8'></head><body style='font-family:Arial'>"+cvHtml()+"</body></html>"],{type:"application/msword"})})}catch(e){}};row.append(b)}).catch(()=>{});
+}
+</script>
+</body>
+</html>
